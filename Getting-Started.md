@@ -54,4 +54,4 @@ request' process which facilitates the exchange of public keys.
 ####OSX
 The current version has been tested on OSX
 ####Windows
-See our guide [Windows Install Guide|https://github.com/mattcollier/noxious/blob/docs/docs/Windows-Quick-Start.md] for detailed instructions. 
+See our guide https://github.com/mattcollier/noxious/wiki/Installing-Noxious-on-Windows for detailed instructions. 
