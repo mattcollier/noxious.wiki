@@ -54,4 +54,4 @@ request' process which facilitates the exchange of public keys.
 ####OSX
 The current version has been tested on OSX
 ####Windows
-See our guide https://github.com/mattcollier/noxious/wiki/Installing-Noxious-on-Windows for detailed instructions. 
+See our [Windows Installation Guide](https://github.com/mattcollier/noxious/wiki/Installing-Noxious-on-Windows) for detailed instructions. 
