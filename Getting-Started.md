@@ -1,4 +1,3 @@
-The current version has been tested on 32bit and 64bit version of Debian Linux, OSX 64bit, and Windows 32bit.
 #####Build Instructions
 ######Linux OS Dependencies
 ```
