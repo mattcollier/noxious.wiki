@@ -29,8 +29,8 @@ This guide is a work in progress, and is intended to be a quick start to getting
 You'll need to use the non light installers, and both 32 and 64 bit installs are required.
 - http://slproweb.com/products/Win32OpenSSL.html
 
-#### Install Node.js and dependencies
-- https://nodejs.org/
+#### Install io.js and dependencies
+- https://iojs.org/en/index.html
 - Open a command prompt and run the following commands
 ````
 npm install atom-shell -g
