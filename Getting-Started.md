@@ -24,10 +24,10 @@ Next, as a **regular user**, clone this repository into the folder of your choic
 ```
 git clone https://github.com/mattcollier/noxious.git
 cd noxious
-npm install
+npm install --ignore-scripts
 ```
 The 'npm install' command will download all the required dependencies.
-#####Rebuild the native modules
+#####Build the native modules
 from inside the noxious folder, run the build script appropriate for your OS.
 
 OS        | Script Name
@@ -39,7 +39,7 @@ OSX       | build_darwin.sh
 At the end of the script execution, you should see 'gyp info ok'.
 
 note: if you already have atom-shell installed on your system, the build scripts
-expect you to have at least v0.22.1.  You may upgrade atom-shell or modify the
+expect you to have at least v0.22.3.  You may upgrade atom-shell or modify the
 'target' specified in the build script as appropriate.
 #####Run noxious
 From inside the noxious folder do:
